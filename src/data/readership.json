@@ -2,10 +2,10 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-04",
-  "updatedAt": "2026-12-05T19:14:17.912Z",
+  "through": "2026-12-05",
+  "updatedAt": "2026-12-06T19:15:43.423Z",
   "totals": {
-    "views": 160,
+    "views": 162,
     "totalUsers": 4,
     "activeUsers": 4
   },
@@ -51,7 +51,7 @@
     {
       "code": "US",
       "name": "United States",
-      "views": 153,
+      "views": 155,
       "totalUsers": 3,
       "activeUsers": 3
     },
