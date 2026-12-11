@@ -2,12 +2,12 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-08",
-  "updatedAt": "2026-12-10T01:28:54.942Z",
+  "through": "2026-12-09",
+  "updatedAt": "2026-12-11T04:22:44.192Z",
   "totals": {
-    "views": 163,
-    "totalUsers": 4,
-    "activeUsers": 4
+    "views": 164,
+    "totalUsers": 5,
+    "activeUsers": 5
   },
   "pages": [
     {
@@ -27,12 +27,12 @@
       "views": 2
     },
     {
-      "path": "/essays/one-outcome-three-questions-why-the-estimand-must-come-before-the-model/",
+      "path": "/essays/if-ai-can-do-the-analysis-what-is-a-statistician-for/",
       "views": 2
     },
     {
-      "path": "/essays/if-ai-can-do-the-analysis-what-is-a-statistician-for/",
-      "views": 1
+      "path": "/essays/one-outcome-three-questions-why-the-estimand-must-come-before-the-model/",
+      "views": 2
     },
     {
       "path": "/essays/off-study-is-not-off-the-evidence/",
@@ -51,9 +51,9 @@
     {
       "code": "US",
       "name": "United States",
-      "views": 156,
-      "totalUsers": 3,
-      "activeUsers": 3
+      "views": 157,
+      "totalUsers": 4,
+      "activeUsers": 4
     },
     {
       "code": "JP",
