@@ -2,12 +2,12 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-10",
-  "updatedAt": "2026-12-12T04:10:17.477Z",
+  "through": "2026-12-11",
+  "updatedAt": "2026-12-13T02:50:40.307Z",
   "totals": {
-    "views": 164,
-    "totalUsers": 5,
-    "activeUsers": 5
+    "views": 165,
+    "totalUsers": 6,
+    "activeUsers": 6
   },
   "pages": [
     {
@@ -51,9 +51,9 @@
     {
       "code": "US",
       "name": "United States",
-      "views": 157,
-      "totalUsers": 4,
-      "activeUsers": 4
+      "views": 158,
+      "totalUsers": 5,
+      "activeUsers": 5
     },
     {
       "code": "JP",
