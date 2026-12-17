@@ -2,12 +2,12 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-15",
-  "updatedAt": "2026-12-16T20:16:25.810Z",
+  "through": "2026-12-16",
+  "updatedAt": "2026-12-17T17:12:41.798Z",
   "totals": {
-    "views": 165,
-    "totalUsers": 6,
-    "activeUsers": 6
+    "views": 167,
+    "totalUsers": 7,
+    "activeUsers": 7
   },
   "pages": [
     {
@@ -35,6 +35,10 @@
       "views": 2
     },
     {
+      "path": "/essays/day-28-dlt-outcome-zh/",
+      "views": 1
+    },
+    {
       "path": "/essays/off-study-is-not-off-the-evidence/",
       "views": 1
     },
@@ -51,9 +55,9 @@
     {
       "code": "US",
       "name": "United States",
-      "views": 158,
-      "totalUsers": 5,
-      "activeUsers": 5
+      "views": 160,
+      "totalUsers": 6,
+      "activeUsers": 6
     },
     {
       "code": "JP",
