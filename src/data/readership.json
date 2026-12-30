@@ -2,10 +2,10 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-28",
-  "updatedAt": "2026-12-29T18:48:46.183Z",
+  "through": "2026-12-29",
+  "updatedAt": "2026-12-30T23:31:05.167Z",
   "totals": {
-    "views": 167,
+    "views": 171,
     "totalUsers": 7,
     "activeUsers": 7
   },
@@ -23,6 +23,10 @@
       "views": 3
     },
     {
+      "path": "/essays/when-has-a-clinical-trial-collected-enough-evidence/",
+      "views": 3
+    },
+    {
       "path": "/essays/before-we-borrow-can-the-evidence-be-repaired/",
       "views": 2
     },
@@ -35,6 +39,10 @@
       "views": 2
     },
     {
+      "path": "/essays/dang-linchuang-shiyan-yijing-huode-zugou-zhengju/",
+      "views": 1
+    },
+    {
       "path": "/essays/day-28-dlt-outcome-zh/",
       "views": 1
     },
@@ -45,17 +53,13 @@
     {
       "path": "/essays/one-outcome-three-questions-why-the-estimand-must-come-before-the-model-zh/",
       "views": 1
-    },
-    {
-      "path": "/essays/when-has-a-clinical-trial-collected-enough-evidence/",
-      "views": 1
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "views": 160,
+      "views": 164,
       "totalUsers": 6,
       "activeUsers": 6
     },
