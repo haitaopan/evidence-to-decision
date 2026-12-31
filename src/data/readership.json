@@ -2,10 +2,10 @@
   "status": "ready",
   "source": "Google Analytics 4",
   "since": "2026-10-24",
-  "through": "2026-12-29",
-  "updatedAt": "2026-12-30T23:31:05.167Z",
+  "through": "2026-12-30",
+  "updatedAt": "2026-12-31T18:41:28.928Z",
   "totals": {
-    "views": 171,
+    "views": 174,
     "totalUsers": 7,
     "activeUsers": 7
   },
@@ -39,6 +39,14 @@
       "views": 2
     },
     {
+      "path": "/essays/cost-per-trustworthy-decision-zh/",
+      "views": 1
+    },
+    {
+      "path": "/essays/cost-per-trustworthy-decision/",
+      "views": 1
+    },
+    {
       "path": "/essays/dang-linchuang-shiyan-yijing-huode-zugou-zhengju/",
       "views": 1
     },
@@ -59,7 +67,7 @@
     {
       "code": "US",
       "name": "United States",
-      "views": 164,
+      "views": 167,
       "totalUsers": 6,
       "activeUsers": 6
     },
